@@ -33,7 +33,6 @@ function createTags(input) {
 function randomSelect() {
   const times = 30;
 
-  //Highlighting & unhighlighting tag
   const interval = setInterval(() => {
     const randomTag = pickRandomTag();
 
@@ -44,7 +43,6 @@ function randomSelect() {
     }, 100);
   }, 100);
 
-  //stopping the randomtag
   setTimeout(() => {
     clearInterval(interval);
 
